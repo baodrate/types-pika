@@ -91,7 +91,7 @@ class TwistedChannel:
     def exchange_declare(
         self,
         exchange: str,
-        exchange_type: ExchangeType = ...,
+        exchange_type: ExchangeType | str = ...,
         passive: bool = ...,
         durable: bool = ...,
         auto_delete: bool = ...,
